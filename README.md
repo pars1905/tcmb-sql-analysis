@@ -22,12 +22,12 @@ This project builds a **3-table relational SQLite database** from TCMB (Central 
 
 | Finding | Detail |
 |---|---|
-| 📉 TL Depreciation | Turkish Lira lost **1,304%** of its value vs USD (2015→2025) |
-| 🔴 Real Rate | Negative real interest rates in **8 out of 11 years** (financial repression) |
-| 📈 CPI-USD Correlation | **0.95+** correlation between USD/TRY and CPI inflation |
+| 📉 TL Depreciation | USD/TRY rose **1,304%** (2.72 → 38.20, 2015→2025) |
+| 🔴 Real Rate | Negative real interest rates (policy rate minus CPI) in **7 out of 11 years** |
+| 📈 CPI-USD Correlation | Correlation between USD/TRY level and annual CPI: **0.68** (11 annual points; descriptive only) |
 | ⚡ Crisis Peak | 2022: CPI hit **72.3%** while policy rate was only 9% (real rate: -63%) |
 | 🟢 Normalization | 2024–2025: First positive real rates since 2020 (+5.6%, +15.9%) |
-| 📊 Regime Analysis | Turkey spent **6 years** in High/Crisis inflation territory (2018–2025) |
+| 📊 Regime Analysis | Turkey spent **5 years** in High/Crisis inflation territory (2018, 2022–2025) |
 
 ---
 
@@ -153,6 +153,7 @@ jupyter notebook tcmb_sql_analysis.ipynb
 ```
 tcmb-sql-analysis/
 ├── tcmb_sql_analysis.ipynb     ← Main SQL analysis notebook
+├── requirements.txt
 ├── tcmb_macro.db               ← SQLite database (3 tables)
 ├── tcmb_sql_analysis.png       ← SQL dashboard visualization
 ├── tcmb_sql_advanced.png       ← Advanced analysis visualization
